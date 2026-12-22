@@ -1,0 +1,1 @@
+Build a one-sentence entry for make.fun bounty u-bryanphan-one-packet-one-genius-upgrade-2ed9c040: the frozen-tomato upgrade sentence, main.py writes it to entry.txt in the output dir.
